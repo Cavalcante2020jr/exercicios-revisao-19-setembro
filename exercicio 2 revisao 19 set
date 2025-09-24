@@ -1,0 +1,23 @@
+def caixa_supermercado():
+    total = 0.0  # Acumulador do valor da compra
+    
+    while True:
+        try:
+            preco = float(input("Digite o preço do produto (ou 0 para encerrar): "))
+            
+            if preco == 0:  # Finaliza a compra
+                break
+            elif preco < 0:
+                print("⚠️ Valor inválido! O preço não pode ser negativo.")
+                continue
+            else:
+                total += preco  # Soma ao total
+            
+        except ValueError:
+            print("⚠️ Entrada inválida! Digite apenas números.")
+
+    print(f"\n💰 Valor total da compra: R$ {total:.2f}")
+
+
+# Executa o programa
+caixa_supermercado()

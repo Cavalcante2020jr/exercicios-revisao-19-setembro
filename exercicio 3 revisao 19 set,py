@@ -1,0 +1,22 @@
+def calcular_fatorial():
+    while True:
+        try:
+            n = int(input("Digite um número inteiro positivo (ou 0): "))
+            
+            if n < 0:
+                print("⚠️ Número inválido! Digite apenas valores positivos ou zero.")
+                continue
+            
+            # Cálculo do fatorial
+            fatorial = 1
+            for i in range(1, n + 1):
+                fatorial *= i
+
+            print(f"\n✅ {n}! = {fatorial}")
+            break
+
+        except ValueError:
+            print("⚠️ Entrada inválida! Digite apenas números inteiros.")
+
+# Executa o programa
+calcular_fatorial()
